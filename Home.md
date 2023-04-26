@@ -1,0 +1,3 @@
+### Welcome to the Tele-LeechX wiki!
+
+Writing Soon ...
